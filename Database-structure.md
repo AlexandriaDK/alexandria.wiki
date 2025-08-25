@@ -1,7 +1,7 @@
 Alexandria uses a relational database (currently MySQL) with constrains to preserve data integrity.
 
 # Database structure
-For users of the Alexandria web site data is mainly *presented* as Persons, Scenarios, Board Games, Conventions, and Magazines. This is only a small part of the complete database structure
+For users of the Alexandria web site data is mainly *presented* as Persons, Scenarios, Board Games, Conventions, RPG systems, and Magazines. This is only a small part of the complete database structure
 
 ## Relation overview (ERD)
 :TODO: entity relationship diagram image
