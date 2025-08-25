@@ -7,7 +7,7 @@ For users of the Alexandria web site data is mainly *presented* as Persons, Scen
 :TODO: entity relationship diagram image
 
 ## Tables
-Some tables have generic purposes (links, trivia, alias, etc.) and can be related to many other tables.
+Some tables have generic purposes (links, trivia, alias, etc.) and can be related to many other tables. Mapping tables are displayed in _italics_.
 
 Some of these tables might not be in the dump and are just remains of Peter's setup during the years.
 
@@ -22,43 +22,43 @@ Some of these tables might not be in the dump and are just remains of Peter's se
 | award_categories  | Categories for awards, links to convention or tag |
 | award_nominee_entities | Relations to persons or games for a single award nomination |
 | award_nominees | Nominees and nomination text for a single award category
+| awards | Main types of awards for a specific convention or tag (not well implemented) |
+| _cgrel_ | _Convention, game, and presentation_ |
+| conset | Sets of conventions, e.g. "Fastaval" as a single entry for all Fastaval conventions |
+| contributor | Contributor from person table to a specific article |
+| convention | Individual convention such as "Fastaval 2024" |
+| feedcontent | Text content from imported RSS feeds for search functionality |
+| feeds | List of RSS/ATOM feeds which are checked hourly for Blog feed page|
+| filedata | Content of individual pages for specific files, using full text indexing |
+| filedownloads | Log of every file download since late 2020. Mostly for debugging |
+| files | Individual files for download, usually scenarios, issues of magazines, convention programmes |
+| game | Individual game such as a scenario, LARP, or board game |
+| game_description | Game description for a game for a specific language |
+| gamerun | Individual runs of LARPs with locations and dates |
+| gamesystem | RPG systems |
+| genre | 9 genres and 4 scenario types. Should be migrated to tags |
+| ggrel | _Game and genre_
+| installation | Installation status for fresh installations |
+| issue | Individual issue of magazine |
+| links | URLs with descriptions for games, conventions, etc. |
+| live_arrangoer | Old import of external lists of Danish LARP organizers |
+| locations | Location table with coordinates used by conventions and game runs |
+| log | Log with editor updates of the database |
+| loginmap | Map between external sites + site id and local user (not person) |
+| _lrel_ | _Location and game/convention_ |
+| magazine | Individual magazines (physical or e-magazines), e.g. "Playground Magazine" |
+| news | News for the front page of Alexandria.dk |
+| _pcrel_ | Persons and conventions (for organizer list) |
+| person | Individual person, usually connected to games, conventions, articles, etc. |
+| _pgrel_ | _Persons, games and title (author, organizer, editor, illustrator, etc. |
+| presentation | Run type for game at convention (e.g. premiere, re-run, cancelled) |
+| remotelogin | Obsolete remote login site data |
+| review | Test table for metions or reviews |
+| reviews| Test table for metions or reviews |
+| rpgforum_posts | Archive of posts from old RPGFORUM site |
+| searches | Log of user searches 
 
 ...
-awards
-cgrel
-conset
-contributor
-convention
-feedcontent
-feeds
-filedata
-filedownloads
-files
-game
-game_description
-gamerun
-gamesystem
-genre
-ggrel
-installation
-issue
-links
-live_arrangoer
-locations
-log
-loginmap
-lrel
-magazine
-news
-pcrel
-person
-pgrel
-presentation
-remotelogin
-review
-reviews
-rpgforum_posts
-searches
 tag
 tags
 title
