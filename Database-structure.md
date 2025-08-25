@@ -3,8 +3,6 @@ Alexandria uses a relational database (currently MySQL) with constrains to prese
 # Database structure
 For users of the Alexandria web site data is mainly *presented* as Persons, Scenarios, Board Games, Conventions, RPG systems, and Magazines. This is only a small part of the complete database structure
 
-## Relation overview (ERD)
-:TODO: entity relationship diagram image
 
 ## Tables
 Some tables have generic purposes (links, trivia, alias, etc.) and can be related to many other tables. Mapping tables are displayed in _italics_.
@@ -66,6 +64,13 @@ Some of these tables might not be in the dump and are just remains of Peter's se
 | userlog | Users' own log of played games and visited conventions |
 | users | Users (including editors) at Alexandria web site |
 | weblanguages | Page texts in different languages |
+
+## Relation overview (ERD)
+Gaze into the mountains of madness!
+
+<a href="https://github.com/user-attachments/assets/2c36a92d-83e0-4f35-8248-440d8ba164af">
+<img width="842" height="624" alt="alexandria_erd" src="https://github.com/user-attachments/assets/2c36a92d-83e0-4f35-8248-440d8ba164af" />
+</a>
 
 # MySQL specific features
 We allow "invalid" dates such as `2012-00-00` to be stored. This is to expand the `DATE` data type in MySQL to allow partial dates where we only know the year or the year and month.
