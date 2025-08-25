@@ -132,10 +132,26 @@ Locations are somewhat exact places in the world. Game runs (such as individual 
 You can also add connections to conventions and game runs here (as well as adding the location at those editor pages as well)
 
 ## News
+News for the Alexandria.dk front page. Short news posts in English only. HTML as well as [[Alexandria markup]] is allowed.
+
+When adding a news item the front page is updated as well as Alexandria's [RSS feed](https://alexandria.dk/rss.php).
+
 ## RPGFORUM
+RPGFORUM was an old popular Danish web forum where many persons in the Danish role-playing community were active. The archive spans from 2001 to 2011 (when the forum closed) and is mainly a tool to search for old posts as loads of Danish activities were documented there.
+
 ## Reviews
+Unused section. As noted at the [[Wishlist|Wishlist#mentions-danish-omtaler]] we would like to have mentions of games, conventions, and so on. This implementation is probably not the one we are moving forward with, so leave the section alone.
+
 ## Translations
+Translations for the Alexandria web site.
+
+Loads of pages use text strings as articles or as simple terms (e.g. "scenario", "game"). At the moment Alexandria is available in Danish, English, Swedish, German, and Norwegian (although the latter two could need some translations).
+
+The text is parsed using `printf` syntax, allowing for expressions such as %s to substitute text, and allowing more advanced expressions such as %1$s to specifically refer to the first argument. 
+
 ## Log
+
+
 ## Tickets
 ## Checkup
 ## Feeds
