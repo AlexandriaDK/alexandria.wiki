@@ -26,6 +26,6 @@ For a more in-depth description of the individual editor pages check out [[Edito
 
 # Advanced features
 
-* You can create links in descriptions and trivia text boxes. It resembles Wikipedia formatting, but only slightly. The simple version is to write e.g. `[[[Peter Brodersen]]]` with three brackets, which links to a search for "Peter Brodersen". If you want to link directly, the code would be `[[[x#|any text]]]` where "x" is the code for the data type (p=person, g=game, c=convention, cx=cancelled convention, cs=con series, sys=RPG system, t=tag), and og # is the id for the convention, etc. For Fastaval 2015 the code would be: `[[[c329|Visit Fastaval 2015]]]`.
+* You can create links in descriptions and trivia text boxes with [[Alexandria markup]]. It resembles Wikipedia formatting, but only slightly. The simple version is to write e.g. `[[[Peter Brodersen]]]` with three brackets, which links to a search for "Peter Brodersen". If you want to link directly, the code would be `[[[x#|any text]]]` where "x" is the code for the data type (p=person, g=game, c=convention, cx=cancelled convention, cs=con series, sys=RPG system, t=tag), and og # is the id for the convention, etc. For Fastaval 2015 the code would be: `[[[c329|Visit Fastaval 2015]]]`.
 * Do you code? The code is [available at Github](https://github.com/AlexandriaDK/alexandria/)
 * Do you love data? Besides the code the data is [available as JSON export](https://alexandria.dk/en/export). Internal notes are removed from the export.
