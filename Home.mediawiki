@@ -4,5 +4,7 @@ Welcome to the Alexandria Wiki!
 * [[Naming policies]]
 * Data access:
 ** [[Alexandria.dk Website]]
+*** [[Editor section]]]
 ** [[Offline edition]]
 ** [[API]]
+* [[Database structure]]
