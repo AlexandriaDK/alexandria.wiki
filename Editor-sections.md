@@ -150,14 +150,25 @@ Loads of pages use text strings as articles or as simple terms (e.g. "scenario",
 The text is parsed using `printf` syntax, allowing for expressions such as %s to substitute text, and allowing more advanced expressions such as %1$s to specifically refer to the first argument. 
 
 ## Log
-
+List of recent edits by editors.
 
 ## Tickets
+User submissions with updates. We should check these regularly and have a better spam filter.
+
 ## Checkup
+Check the consistency and outliers for the data in the database such as persons without connections to anything, possible wrong language/country codes (e.g. `sv` for Sweden, but `sv` is the country code for El Salvador), etc.
+
 ## Feeds
+Blog feeds to be fetched hourly. These are shown at the [public blog page](https://alexandria.dk/en/feeds). There is also an [RSS meta feed](https://alexandria.dk/en/feedrss) that includes every blog.
+
+The owner should include the name of the blog publisher (can be any text) and underneath an optional ID if the person exists at Alexandria.
 
 # Administrator sections
+Some sections are only available to administrators of Alexandria.
+
 ## Achievements
+
+
 ## Users
 ## Markup
 ## Debug
