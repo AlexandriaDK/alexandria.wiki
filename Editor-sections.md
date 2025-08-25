@@ -46,15 +46,25 @@ You can add an optional organizer such as a group name (e.g. "TRC - Taastrup Rol
 
 ## Con
 A convention (con) is a planned open event with a focus on gaming or related activity (e.g. Cosplay). This includes most events spanning several days, but not individual LARPs. 
+
 **Name**: Name of the con without the year. More cons can have the same name, e.g. "Fastaval".
+
 **Year**: Four digit year for the time of the event.
+
 **Start date, End date**: Exact date for the start and end of the con if known.
+
 **Location**: Name of location of the place including name of town, e.g. "Katrinebjergskolen, Århus". After saving a Map link will appear to connect the event to a known location.
+
 **Country code**: Two letter ISO country code for the location of the con, e.g. `se` for Sweden.
+
 **Description**: Various objective information about the event, e.g. guests of honor, pricing, major events at the con. Usually taken from their own folder or web site.
+
 **Internal note**: Stuff that could be useful in the future in an expansion of Alexandria's model (e.g. cost).
+
 **Con series**: The series this con is connected to. Default is Other, a catch-all for cons not part of any series.
+
 **Data validity**: Status for collection and entering data for the convention. Some selections will have the con show up on the [public to-do](https://alexandria.dk/en/todo) page.
+
 **Cancelled?**: Whether the convention was cancelled. The details about the cancellation should be written under the description or as a trivia.
 
 ## Con series
@@ -95,7 +105,32 @@ An issue is a publication of a single issue for a magazine. The release date is 
 
 Click the "_x_ entries" underneath an issue to view the individual articles.
 
+#### Entries
+Every individual entry (usually articles) for a magazine).
+
+Leave the title and page blank to add a colophone section.
+
+"Reference to existing entry" should be any topic in the database that the article mentions, e.g. interview with a person, reference to a new RPG system, review of a convention, etc. This makes it possible to find the article underneath a person, scenario, convention, etc.
+
+"Copy of existing game" is to link to an individual scenario page, if the scenario was published in the issue of the magazine.
+
 ## Locations
+Locations are somewhat exact places in the world. Game runs (such as individual LARP runs) and conventions can be connected to locations, thereby allowing us to show every event that has taken place at a location.
+
+**Name**: The most popular name for the place. It can be in a local language, but you should add aliases if the place is known under different names (or if it has changed name over the time)
+
+**Address**: Full address, including zip code and city, excluding the country
+
+**City**: Closest city/town. It might be the same as included in the address.
+
+**Country code**: Two letter ISO country code for the location
+
+**Coordinate**: Latitude, Longitude. You can search the map and click the map to update the coordinate.
+
+**Note**: Stuff such as a URL or other relevant notes.
+
+You can also add connections to conventions and game runs here (as well as adding the location at those editor pages as well)
+
 ## News
 ## RPGFORUM
 ## Reviews
