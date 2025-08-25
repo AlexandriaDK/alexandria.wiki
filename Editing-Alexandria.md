@@ -4,7 +4,9 @@ The editor section for Alexandria is accessed at <https://alexandria.dk/adm/> (_
 
 An editor can add, update and delete every person, game, congress, texts, etc. It gives freedom under responsibility.
 
-# The basics
+For a more in-depth description of the individual editor pages check out [[Editor sections]].
+
+# The Basics
 * Most informations are connected at the game page. This is where you connect persons and conventions for a scenario. The scenario will also be displayed at the public section for connected persons and conventions
 * You can create new persons directly at the game page if they do not already exist. Conventions must be created in advance if they are to be connected to a game. Don't worry if you have added a game, but are missing people and conventions. You can always save, and later on edit the game again and connect the new items.
 * You must save a game, before you can add genres, links, trivia, aliases, runs, files, etc.
