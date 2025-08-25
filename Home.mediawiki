@@ -10,4 +10,5 @@ Welcome to the Alexandria Wiki!
 ** [[API]]
 ** [[Unchecked data]]
 * [[Database structure]]
+* [[Code structure]]
 * [[Alexandria markup]]
