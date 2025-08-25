@@ -37,38 +37,35 @@ Some of these tables might not be in the dump and are just remains of Peter's se
 | gamerun | Individual runs of LARPs with locations and dates |
 | gamesystem | RPG systems |
 | genre | 9 genres and 4 scenario types. Should be migrated to tags |
-| ggrel | _Game and genre_
+| ggrel | _Game and genre_ |
 | installation | Installation status for fresh installations |
 | issue | Individual issue of magazine |
 | links | URLs with descriptions for games, conventions, etc. |
 | live_arrangoer | Old import of external lists of Danish LARP organizers |
 | locations | Location table with coordinates used by conventions and game runs |
 | log | Log with editor updates of the database |
-| loginmap | Map between external sites + site id and local user (not person) |
+| loginmap | Map between external sites + site id and users (not person) |
 | _lrel_ | _Location and game/convention_ |
 | magazine | Individual magazines (physical or e-magazines), e.g. "Playground Magazine" |
 | news | News for the front page of Alexandria.dk |
 | _pcrel_ | Persons and conventions (for organizer list) |
 | person | Individual person, usually connected to games, conventions, articles, etc. |
-| _pgrel_ | _Persons, games and title (author, organizer, editor, illustrator, etc. |
+| _pgrel_ | _Persons, games and title (author, organizer, editor, illustrator, etc._ |
 | presentation | Run type for game at convention (e.g. premiere, re-run, cancelled) |
 | remotelogin | Obsolete remote login site data |
 | review | Test table for metions or reviews |
 | reviews| Test table for metions or reviews |
 | rpgforum_posts | Archive of posts from old RPGFORUM site |
 | searches | Log of user searches 
-
-...
-tag
-tags
-title
-trivia
-updates
-user_achievements
-userlog
-users
-weblanguages
-
+| tag | Description of individual tags |
+| tags | Tags associated with a game |
+| title | Type of person association with a game (e.g. author, designer, translator) |
+| trivia | Trivia for games, conventions, persons, etc. |
+| updates | User submitted updates for editor review |
+| user_achievements | Achievements unlocked by individual logged in users |
+| userlog | Users' own log of played games and visited conventions |
+| users | Users (including editors) at Alexandria web site |
+| weblanguages | Page texts in different languages |
 
 # MySQL specific features
 We allow "invalid" dates such as `2012-00-00` to be stored. This is to expand the `DATE` data type in MySQL to allow partial dates where we only know the year or the year and month.
