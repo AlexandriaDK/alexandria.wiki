@@ -2,9 +2,10 @@ Welcome to the Alexandria Wiki!
 
 * [[Wishlist]]
 * [[Naming policies]]
+* [[Editing Alexandria]]
 * Data access:
 ** [[Alexandria.dk Website]]
-*** [[Editor section]]
+*** [[Editor sections]]
 ** [[Offline edition]]
 ** [[API]]
 * [[Database structure]]
