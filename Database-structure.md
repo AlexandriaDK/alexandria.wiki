@@ -3,9 +3,10 @@ Alexandria uses a relational database (currently MySQL) with constrains to prese
 # Database structure
 For users of the Alexandria web site data is mainly *presented* as Persons, Scenarios, Board Games, Conventions, RPG systems, and Magazines. This is only a small part of the complete database structure
 
-
 ## Tables
-Some tables have generic purposes (links, trivia, alias, etc.) and can be related to many other tables. Mapping tables are displayed in _italics_.
+Some tables have generic purposes (links, trivia, alias, etc.) and can be related to many other tables. These are displayed in **bold**.
+
+Mapping tables are displayed in _italics_.
 
 Some of these tables might not be in the dump and are just remains of Peter's setup during the years.
 
@@ -13,7 +14,7 @@ Some of these tables might not be in the dump and are just remains of Peter's se
 |-------------------|-------------|
 | achievements      | Possible achievements for visitors of the web site |
 | actions_log       | Experiment for working with actions (such as asking Alexa about a scenario) |
-| alias             | List of aliases for a person, game, convention, etc. |
+| **alias**             | **List of aliases for a person, game, convention, etc.** |
 | article           | A single article in an issue |
 | article_reference | Reference from a single article to a person, game, convention, etc. |
 | atl               | Old [Atlantis Scenario Service](https://atlantis.alexandria.dk/) content table |
@@ -29,16 +30,16 @@ Some of these tables might not be in the dump and are just remains of Peter's se
 | feeds | List of RSS/ATOM feeds which are checked hourly for Blog feed page|
 | filedata | Content of individual pages for specific files, using full text indexing |
 | filedownloads | Log of every file download since late 2020. Mostly for debugging |
-| files | Individual files for download, usually scenarios, issues of magazines, convention programmes |
+| **files** | **Individual files for download, usually scenarios, issues of magazines, convention programmes** |
 | game | Individual game such as a scenario, LARP, or board game |
 | game_description | Game description for a game for a specific language |
 | gamerun | Individual runs of LARPs with locations and dates |
 | gamesystem | RPG systems |
 | genre | 9 genres and 4 scenario types. Should be migrated to tags |
-| ggrel | _Game and genre_ |
+| _ggrel_ | _Game and genre_ |
 | installation | Installation status for fresh installations |
 | issue | Individual issue of magazine |
-| links | URLs with descriptions for games, conventions, etc. |
+| **links** | **URLs with descriptions for games, conventions, etc.** |
 | live_arrangoer | Old import of external lists of Danish LARP organizers |
 | locations | Location table with coordinates used by conventions and game runs |
 | log | Log with editor updates of the database |
@@ -58,7 +59,7 @@ Some of these tables might not be in the dump and are just remains of Peter's se
 | tag | Description of individual tags |
 | tags | Tags associated with a game |
 | title | Type of person association with a game (e.g. author, designer, translator) |
-| trivia | Trivia for games, conventions, persons, etc. |
+| **trivia** | **Trivia for games, conventions, persons, etc.** |
 | updates | User submitted updates for editor review |
 | user_achievements | Achievements unlocked by individual logged in users |
 | userlog | Users' own log of played games and visited conventions |
