@@ -1,0 +1,79 @@
+The [editor section](https://alexandria.dk/adm/) of the web site has different parts where an editor can create, edit or delete items.
+
+# Editor sections
+Some sections share the same sub-sections, such as adding links, aliases, trivia, files, etc. to the current item.
+
+## Info
+Description of different sections, as well as list of active editors
+
+## Person
+First name and surname for a person.
+
+Names are unique. Add IMDb style (II), (III), etc. to the name (e.g. `Bo Thomasen (II)`) if the name is already in use. This constraint might be removed in the future as it is not strictly needed.
+
+Internal note is useful for mentioning that the person is not the same as a similar sounding person. Also for mentioning if a person does not want to be present in Alexandria.
+
+We also store a possible deadname here with a description of our contact with the person. A deadname should also be added as an alias, but NOT as a visible alias. Having the deadname as an alias helps when entering a new game. If an alias is entered (e.g. the deadname) the person still shows up, preventing re-creating the person under the deadname.
+
+Internal notes (as well as deadnames not marked as "Visisble") are not exported and therefore not visible for ordinary users.
+
+Pseudonyms are not persons. Add them as aliases instead.
+
+Groups of people are not persons as well. Create a tag linking to the people, or create the name as an alias for every member of the group. 
+
+Date of birth and date of death should only be used if the information is publicly available. We mainly use it for deceased persons.
+
+## Game
+A game is a single, public known, time limited game. This includes regular con scenarios, LARPs, and designer board game.
+
+**Title**: If the game has no title and is only known in the programme by the RPG system it is advised to create a title based on the system and add a corresponding event, e.g. "AD&D (Fastaval 1990)". This suffix can also be useful if multiple different scenarios happen to have the same title, but this is not necessary.
+
+**Description**: If possible the original description of the game. Several descriptions can be added by pressing the [+] link. Add the language code (e.g. "sv") or the language code and a location pointer if several different descriptions have been publicised (e.g. "sv (GothCon 89)"). Every language serves as its own tab. Double click on the tab to change the language code.
+If the task of transcribing the description is too cumbersome simply type a couple of lines (for ease of recognition) and add ".." to the end to mark that the description is not final. 
+
+**Internal note**: E.g. details about file distribution rights for a scenario by the author. Also other stuff that could be useful in the future in an expansion of Alexandria's model (e.g. cost of participating in the game, expected game length). Add your initials if you have questions or answers. 
+
+**Participants**: An integer or a range of GMs and players. E.g. type 4-6 for 4 to 6 players. You can add more details as well.
+
+**Board game?**: Is this a board game? If in doubt ask the author of their view of their own work.
+**RPG System**: The RPG system the scenario was originally designed for. This list is derived from the [RPG System](https://alexandria.dk/en/adm/#rpgsystem) section. You can add a note here e.g. "2nd edition", "Forgotten Realms" and so on. If the RPG system is unknown you can add the custom system name as a note.
+
+**By**: People who have created the game. Type in the name of the person (with the help of autocomplete), select the role (e.g. author, illustrator) and add a possible note (e.g. "Character design"). Add another row by clicking the ➕sign). A single person should be noted several times if they have more than one role connected to the game. Remove a person from the list by pressing the 🗑️ icon. If the background of a name of a person is not green the person is not found in the current list of persons in Alexandria. Press the 👤 icon to dynamically add the person.
+
+You can add an optional organizer such as a group name (e.g. "TRC - Taastrup Roleplaying Club") or other moniker the authors and organizers are known as.
+
+**Con**: The conventions the game has been played at. The current connected conventions are listed at the left side. At the right side all conventions in Alexandrias are listed. Connect a convention by selecting it at the right side and press the appropriate button to add it to the left side. Similarly select a convention at the left side and click "Remove" to remove it.
+
+## Con
+A convention (con) is a planned open event with a focus on gaming or related activity (e.g. Cosplay). This includes most events spanning several days, but not individual LARPs. 
+**Name**: Name of the con without the year. More cons can have the same name, e.g. "Fastaval".
+**Year**: Four digit year for the time of the event.
+**Start date, End date**: Exact date for the start and end of the con if known.
+**Location**: Name of location of the place including name of town, e.g. "Katrinebjergskolen, Århus". After saving a Map link will appear to connect the event to a known location.
+**Country code**: Two letter ISO country code for the location of the con, e.g. `se` for Sweden.
+**Description**: Various objective information about the event, e.g. guests of honor, pricing, major events at the con. Usually taken from their own folder or web site.
+**Internal note**: Stuff that could be useful in the future in an expansion of Alexandria's model (e.g. cost).
+**Con series**: The series this con is connected to. Default is Other, a catch-all for cons not part of any series.
+**Data validity**: Status for collection and entering data for the convention. Some selections will have the con show up on the [public to-do](https://alexandria.dk/en/todo) page.
+**Cancelled?**: Whether the convention was cancelled. The details about the cancellation should be written under the description or as a trivia.
+
+## Con series
+
+## RPG System
+## Tag
+## Magazine
+## Locations
+## News
+## RPGFORUM
+## Reviews
+## Translations
+## Log
+## Tickets
+## Checkup
+## Feeds
+
+# Administrator sections
+## Achievements
+## Users
+## Markup
+## Debug
