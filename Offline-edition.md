@@ -3,6 +3,8 @@ Every night an offline edition of Alexandria is created. This is basically just 
 
 This file does not include all the scenarios and other files, which at the moment takes up about 40 GB of data.
 
+The Offline edition can be [viewed online](https://loot.alexandria.dk/AlexandriaOffline/).
+
 ## Updater script
 The offline edition includes a Powershell updater. It has two features:
 
