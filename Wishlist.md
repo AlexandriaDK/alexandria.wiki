@@ -32,7 +32,7 @@ I mentioned that my personal to-do list has become more of a wishlist. These are
 * Better calender overview (hi Jost!) and implementation. Calender feeds.
 * Country flags (*not* "language flags") at event overview, calendar, etc.
 * Information about expected length of tabletop scenarios and board games to make it easier to find a game with a preferred playing time.
-* My friend and awesome web developer, designer and RPG'er [Morten Dk](https://www.facebook.com/groups/1602088646679278/user/632465662/?__cft__[0]=AZX3b94fgAAPD0115_dgNyeocw9uTyptOGcDJY_gC08VbttYhjcGgdyaaO_3VYlgs1tO9dzgQkOaCxGeEVplUZQxao1ascGvlDVZQ25L8nomK3Q6ZjRomhq04K_xD-u9CkDdSuRmOgEH8w16rC09uiAu&__tn__=-]K-R) has more than one time mentioned that he would love to shine the site up. We should take him up on his word.
+* My friend and awesome web developer, designer and RPG'er [morten.dk](https://github.com/mortendk) has more than one time mentioned that he would love to shine the site up. We should take him up on his word.
     I don't think apps are that interesting anymore. Usually they get published by someone with a developer account for different app stores and then get unmaintained. Modern web development should be preferable, even though some people still prefer to go though an app store instead of just bookmarking a web page to their home screen.
 
 ## Languages
@@ -48,7 +48,7 @@ I mentioned that my personal to-do list has become more of a wishlist. These are
 * Cleanup of the current "Read/GM'ed/Played/Visisted" system, perhaps with more details. More of a "diary"; when did you play a specific scenario? At which convention or at which run?
 
 ## Server maintenance, backup, distribution, installation
-* Easier installation for own setup. [Thomas Mertz](https://www.facebook.com/groups/1602088646679278/user/100001776517209/?__cft__[0]=AZX3b94fgAAPD0115_dgNyeocw9uTyptOGcDJY_gC08VbttYhjcGgdyaaO_3VYlgs1tO9dzgQkOaCxGeEVplUZQxao1ascGvlDVZQ25L8nomK3Q6ZjRomhq04K_xD-u9CkDdSuRmOgEH8w16rC09uiAu&__tn__=-]K-R) has worked on a Docker edition, but it is not published or maintained actively.
+* Easier installation for own setup. [Thomas Mertz](https://github.com/tmertz) has worked on a Docker edition, but it is not published or maintained actively.
 * Switching over to Composer for different PHP libraries during installation.
 * Updating the editor system to save every revision, making it easier to check what more specifically has been updated. Right now we only log that a person has updated something at a specific point in time.
 * Make sure at least one other person uses backups, the Google Drive share for the content, etc. Even though there are remote backups, scenarios are shared in Google Drive, the code is out there and we have distributed more than 100 USB drives it would be fantastic to know that another person has a backup. Stuff can deteriorate sharply if left behind.
