@@ -32,3 +32,5 @@ We want to make content accessible in several languages for several countries. W
 We can proactively change content, such as changing _Hviderusland_ (White Russia) to _Belarus_ for the Danish name for the `by` language code, by overriding the Danish name in the `intl` ICU libraries.
 
 We separate language and countries. We do not use country flags for languages. Some countries share the same language (e.g. German for Germany, Switzerland, Austria, ...), and some countries have several languages (e.g. French and English for Canada, Bokmål and Nynorsk for Norway).
+
+We use [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) for country codes (`dk` for Denmark, `se` for Sweden, ...) and [ISO 639-1](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) for language codes (`nb` for Bokmål, `nn` for Nynorsk, `da` for Danish, ...). In rare cases we might want to be flexible.
