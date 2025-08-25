@@ -44,6 +44,8 @@ You can add an optional organizer such as a group name (e.g. "TRC - Taastrup Rol
 
 **Con**: The conventions the game has been played at. The current connected conventions are listed at the left side. At the right side all conventions in Alexandrias are listed. Connect a convention by selecting it at the right side and press the appropriate button to add it to the left side. Similarly select a convention at the left side and click "Remove" to remove it.
 
+Also: Tags, genres, runs ...
+
 ## Con
 A convention (con) is a planned open event with a focus on gaming or related activity (e.g. Cosplay). This includes most events spanning several days, but not individual LARPs. 
 
@@ -167,8 +169,33 @@ The owner should include the name of the blog publisher (can be any text) and un
 Some sections are only available to administrators of Alexandria.
 
 ## Achievements
+List of all possible achievements. These are awarded to logged in users (also non-editors) at the Alexandria web page.
 
+Every achievement label is visible at the [My Overview](https://alexandria.dk/en/myhistory) page. The description is only shown when the achievement is unlocked.
+
+Achievements are individually implemented directly in the PHP code of the web page.
 
 ## Users
+List of users that have logged into Alexandria.
+
+Check "Editor" and submit to allow a user to become an editor and edit content at Alexandria and access the Editor section. The user will need to login again to get his new privileges.
+
+This should probably be changed to be checked for every request instead of just storing it in the session variables.
+
 ## Markup
+Update simple markup with direct links. Checks all descriptions for trivia, tags, game descriptions, conventions and RPG systems for internal links that could be more direct, e.g. updating `[[[Peter Brodersen]]]` to `[[[p1|Peter Brodersen]]]`, linking directly and having the correct CSS style instead of just performing a search.
+
 ## Debug
+Some debug variables. Mainly just the current session data.
+
+# Shared sections
+As mentioned, some sections share the same sub-sections.
+
+## Links
+
+## Trivia
+
+## Alias
+
+## Files
+
