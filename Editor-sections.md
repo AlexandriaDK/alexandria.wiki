@@ -58,10 +58,43 @@ A convention (con) is a planned open event with a focus on gaming or related act
 **Cancelled?**: Whether the convention was cancelled. The details about the cancellation should be written under the description or as a trivia.
 
 ## Con series
+A con series is a list of of cons that are connected to each other by the same organizing group or are clearly sequels to each other.
+
+**Name**: The generic name for all cons in this series, usually based on a running name (e.g. ARCON) or the organizing group (e.g. "Con II Crew").
+
+**Description**: Any objective information of the con series as a whole.
+
+**Internal note**: Any internal information of the con series as a whole.
+
+**Country code**: Two letter ISO country code for the location of the con, e.g. `dk` for Denmark. Any convention under this con series without a country code present will default to this country. This makes it easier to have all the conventions for a single con series located in the same country.
 
 ## RPG System
+An RPG system is an indepent role-playing system. A single RPG system usually contains variations such as editions within itself. These specifications will usually be added for the simple game. If a large amount of scenarios are written in specific variations (e.g. AD&D vs. Dungeons & Dragons 5th Editions) it makes sense to have separate entries for the two editions.
+
+**Name**: The generic name for the system.
+
+**Description**: Any objective information of the system as a whole such as authors, distributors, releases, dates, expansions, and so on.
+
 ## Tag
+A tag is a keyword (one or several words) that can be attached to one or several games. This is useful for scenarios with sequels, organizer groups, themes, time periods and so on. Tags can exist without any games connected to it as a form of article of a topic.
+
+Fields:
+**Tag**: The tag keyword
+
+**Description**: Any useful information about the tag. This can be like an article by itself.
+
 ## Magazine
+A magazine is a series of issues under the same brand, organization or name. It should somewhat be related to role-playing, board gaming or gaming culture otherwise.
+
+A magazine can be originally a physical magazine or an e-magazine (including newsletters, fanzines, etc.)
+
+Click the "_x_ issues" link underneath a magazine to view the individual issues.
+
+### Issues
+An issue is a publication of a single issue for a magazine. The release date is simply sorting key. The date does not have to exact.
+
+Click the "_x_ entries" underneath an issue to view the individual articles.
+
 ## Locations
 ## News
 ## RPGFORUM
