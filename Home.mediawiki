@@ -12,3 +12,4 @@ Welcome to the Alexandria Wiki!
 * [[Database structure]]
 * [[Code structure]]
 * [[Alexandria markup]]
+* [[Backup]]
