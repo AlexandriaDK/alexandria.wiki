@@ -3,7 +3,7 @@ Alexandria is backed up in several ways.
 # Server backup
 The server runs as a droplet at [DigitalOcean](https://www.digitalocean.com/) which takes a backup of the server once a week. The last four backups are stored at DigitalOcean.
 
-# Database backup
+# Local database backup
 Every night a mysqldump is run for all tables except `rpgforum_posts` and `filedata` as these are huge and do not need daily backups (filedata, containing all text from PDFs and other downloadable files can easily be reconstructed). These dumps are stored for a month each.
 
 Every month a mysqldump is run for all tables. This monthly backup is stored for a year.
