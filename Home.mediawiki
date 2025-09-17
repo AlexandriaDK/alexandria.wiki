@@ -9,6 +9,9 @@ Welcome to the Alexandria Wiki!
 ** [[Offline edition]]
 ** [[API]]
 ** [[Unchecked data]]
+* Translations:
+** [[Website texts]]
+** [[Aliases]] (names, scenario titles, etc.)
 * [[Database structure]]
 * [[Code structure]]
 * [[Alexandria markup]]
