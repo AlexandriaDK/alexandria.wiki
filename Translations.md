@@ -21,7 +21,7 @@ Example: The scenario **Hvid Død** (original Danish title) has translations for
 In all cases aliases of the title is shown underneath the title, with the original title shown as bold text.
 
 ## [[Website texts]]
-The text strings for the web site is stored in the database and accessible through the [[Editor sections]].
+The text strings for the web site is stored in the database and accessible through the [[Editor section|Editor sections#translations]].
 
 Every text string is first read in English (which is assumed complete) and then overloaded with the current language. Non-translated strings will therefore show up in English.
 
