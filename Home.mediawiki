@@ -16,3 +16,4 @@ Welcome to the Alexandria Wiki!
 * [[Code structure]]
 * [[Alexandria markup]]
 * [[Backup]]
+* [[Design guidelines]]
